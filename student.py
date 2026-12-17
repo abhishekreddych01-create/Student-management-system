@@ -1,4 +1,4 @@
-student_name="Ravi"
+student_name="Abhishek"
 marks=75
 print("student management system")
 print("student name:",student_name)
